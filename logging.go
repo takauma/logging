@@ -110,7 +110,7 @@ func (l *Logger) writeFile(line string) {
 	}
 	if err != nil {
 		if !l.failing {
-			fmt.Fprintf(os.Stderr, "logging: ログファイルに書き込めません（ファイルへの出力を飛ばします）: %v\n", err)
+			fmt.Fprintf(os.Stderr, "logging: ログファイルの書き込みに失敗しました。ログ出力をスキップします: %v\n", err)
 		}
 		l.failing = true
 		return
