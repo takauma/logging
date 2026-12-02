@@ -167,7 +167,7 @@ func (l *Logger) archivePath(day time.Time) string {
 // fileExt ログファイルの拡張子.
 const fileExt = ".log"
 
-// now 今の時刻を返します（テストで日付の変わり目を試すために差し替えられるようにしています）.
+// now 今の時刻を返します（日付の変わり目の動きを確かめるときに差し替えられるようにしています）.
 var now = time.Now
 
 // startOfDay その日の0時0分を返します.
